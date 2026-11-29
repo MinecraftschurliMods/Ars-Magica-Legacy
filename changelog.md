@@ -1,6 +1,8 @@
 # Additions
 
 - New block: Witchwood Shelf
+- New potion effect textures by the amazing @MoonlitLamps
+    - They also made the Witchwood Shelf texture
 
 # Changes
 
