@@ -18,7 +18,7 @@
       "type": "arsmagicalegacy:environment_attribute",
       "environment_attribute": {
         "type": "minecraft:visual/moon_phase",
-        "value": "new_moon"
+        "value": "full_moon"
       }
     }
   ],
