@@ -58,8 +58,9 @@ public class ObeliskBlockEntity extends EtheriumGeneratorBlockEntity implements 
 
     @Override
     public void tick(Level level, BlockPos pos, BlockState state) {
-        if (burnTime > 0) {
-            etherium = Math.clamp(etherium + etheriumPerTick, 0, getMaxAmount());
+        int maxAmount = getMaxAmount();
+        if (burnTime > 0 && etherium < maxAmount) {
+            etherium = Math.clamp(etherium + etheriumPerTick, 0, maxAmount);
             burnTime--;
             setChanged();
         }
