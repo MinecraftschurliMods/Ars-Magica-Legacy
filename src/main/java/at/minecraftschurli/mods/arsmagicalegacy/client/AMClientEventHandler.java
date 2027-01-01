@@ -411,7 +411,7 @@ final class AMClientEventHandler {
                 stack.set(AMDataComponents.SPELL, spell);
                 ClientPacketDistributor.sendToServer(new SetActiveShapeGroupPacket(spell.activeShapeGroup()));
             }
-            while (SPELL_CUSTOMIZATION.consumeClick()) {
+            while (!SpellBookItem.isSpellBook(stack) && SPELL_CUSTOMIZATION.consumeClick()) {
                 mc.setScreen(new SpellCustomizationScreen(spell, hand));
             }
         }
